@@ -1,12 +1,14 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { RouterLink, RouterOutlet } from '@angular/router';
+import { GestioRamdonUser } from './services/gestio-ramdon-user/gestio-ramdon-user';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  imports: [RouterOutlet, RouterLink],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
 export class App {
-  protected readonly title = signal('Evualacion_PPW_TixiJ');
+  tittle= 'Jose Tixi - Evualacion_PPW_TixiJ';
 }

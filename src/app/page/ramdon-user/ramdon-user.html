@@ -1,0 +1,28 @@
+<h1>GEstion de Usuarios Randomn</h1>
+
+<input type="number" name="" id=""> Ingrese el numero de usuarios a registrar
+<button></button> 
+
+<table class="tabla-user">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Nombre-Reporte</th>
+            <th>Fecha de auditoria</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr *ngFor="let user of users; let i = index">
+            <td>{{user.id}}</td>
+            <td>{{user.name}}</td>
+            <td>{{user.auditDate}}</td>
+
+            <td>
+                <button [routerLink]="['/gestio-ramdon-user', user.id]" class=" btn-detalle">
+                    VER 
+                </button>
+            </td>
+        </tr>
+    </tbody>
+</table>
